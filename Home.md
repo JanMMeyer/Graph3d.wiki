@@ -1,6 +1,8 @@
 # Graph3d
 3D Graph Visualization Tool created with Unity3d 5.5.4.
 
+![demo gif](https://github.com/JanMMeyer/Graph3d/blob/master/g3ddemosmall.gif)
+
 <b>The project is currently in alpha stage.</b>
 
 The "Assets" folder should contain everything you need to open and run the project in Unity. The C# source code hides in Assets/scripts.
